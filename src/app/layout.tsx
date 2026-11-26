@@ -130,6 +130,13 @@ export default function RootLayout({
             Our iframes use fixed inline heights and load with loading="lazy",
             so they render and submit correctly without form_embed's auto-
             resize helper. */}
+              {/* GHL External Tracking (Settings > External Tracking) */}
+        <Script
+          id="ghl-external-tracking"
+          src="https://link.msgsndr.com/js/external-tracking.js"
+          data-tracking-id="tk_c154d5b59f8b4b16ba7767a334319b58"
+          strategy="afterInteractive"
+        />
       </body>
     </html>
   )
